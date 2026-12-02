@@ -5,8 +5,6 @@
 🌑 About me:
 Currently a student on UniSATC, Criciúma:
 - 🤓 Third Year at "Engenharia da Computação" in college, UniSATC (5º Fase/5º Phase);
-- 💻 PHP Developer working with the Adianti Framework and PostgreSQL;
-- 🏦 Currently working on API integrations (Banks, Mercado Livre, Shopee, etc.);
 - 🤠 On free time I usually play video games, read manga/manhwa/manhua or light novels;
 - ☎️ Discord: herudegas
 - 🎮 Steam: нεrυd̶εɢคƞ
